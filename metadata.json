@@ -1,0 +1,8 @@
+{
+  "name": "Remix StudyPulse",
+  "description": "Complete online study platform featuring interactive courses, virtual study lounges, smart flashcard decks, timed quiz arena, focus timer, and AI study companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">StudyPulse</string>
+    <string name="nav_home">Explore</string>
+    <string name="nav_rooms">Study Rooms</string>
+    <string name="nav_flashcards">Flashcards</string>
+    <string name="nav_quiz">Quiz Arena</string>
+    <string name="nav_timer">Focus Timer</string>
+    <string name="nav_notes">Notes &amp; AI</string>
+    <string name="search_placeholder">Search courses, topics, or flashcards…</string>
+    <string name="welcome_headline">Ready to excel today?</string>
+    <string name="start_study_session">Join Live Study Lounge</string>
+    <string name="profile_photo_description">Your profile photo</string>
+    <string name="profile_photo_add">Add Photo</string>
+    <string name="profile_photo_change">Change Photo</string>
+    <string name="profile_photo_remove">Remove</string>
+    <string name="profile_photo_saved">Profile photo saved</string>
+    <string name="profile_photo_error">Could not load selected photo</string>
+    <string name="profile_photo_removed">Profile photo removed</string>
+</resources>
